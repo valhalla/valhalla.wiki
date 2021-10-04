@@ -4,7 +4,7 @@ Once a week we organize an hour of discussing open PRs to speed up the review pr
 
 Below you'll find a list where you can register with your name, email and preferred days & times (all in UTC please). At the end of each week we'll determine the exact day and time based on the registrants and send out an invitation to a virtual meeting.
 
-### Registration for week 2021.10.04 - 2021.10.10 (week 40)
+### Registration for week 2021.10.11 - 2021.10.17 (week 41)
 
 If you want to participate, please edit this document and add your details to an empty row. Your email is optional and will be used to announce the final day & time.
 

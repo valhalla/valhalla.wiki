@@ -10,7 +10,7 @@ If you want to participate, please edit this document and add your details to an
 
 | Name       	| Email            	| PR/Topic                                                	| Timezone 	| Preferred day/time (in UTC) 	|
 |------------	|------------------	|---------------------------------------------------------	|----------	|-----------------------------	|
-| Nils Nolde 	| nils at gis-ops dot com 	| [#3281](https://github.com/valhalla/valhalla/pull/3206) 	| Berlin   	| Mo - Fr, 7 am - 3 pm        	|
+| Nils Nolde 	| nils at gis-ops dot com 	| [#3206](https://github.com/valhalla/valhalla/pull/3206) 	| Berlin   	| Mo - Fr, 7 am - 3 pm        	|
 |            	|                  	|                                                         	|          	|                             	|
 |            	|                  	|                                                         	|          	|                             	|
 |            	|                  	|                                                         	|          	|                             	|

@@ -6,6 +6,8 @@ You can find some more information on the [OSM GSoC](https://wiki.openstreetmap.
 
 Very soon we'll give some more context around the project and outline the rough steps.
 
+You can contact us to express your interest in the associated issue: https://github.com/valhalla/valhalla/issues/3999, and we'll take further communication from there.
+
 ## The process
 
 Officially the application period for GSoC will start on 20.03.2023. However, we understand and appreciate that you don't want to wait that long to get your hands dirty. We'd ask you to follow the following:

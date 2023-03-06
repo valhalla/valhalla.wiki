@@ -2,7 +2,7 @@ In the following sections, we'd like to describe a bit better what we expect fro
 
 ## The project
 
-This project will be a GSoC first-timer. You can find some more information on the [OSM GSoC](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2023/Project_ideas) page.
+You can find some more information on the [OSM GSoC](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2023/Project_ideas) page.
 
 Very soon we'll give some more context around the project and outline the rough steps.
 

@@ -1,22 +1,20 @@
-In the following sections, we'd like to describe a bit better what we expect from applicants and what applicants can expect from us (and what not). Anyone wanting to engage with our project for GSoC 2023 should read and follow this document carefully.
+In the following sections, we'd like to describe a bit better what we expect from applicants and what applicants can expect from us (and what not). Anyone wanting to engage with our project for GSoC 2026 should read and follow this document carefully.
 
 ## The project
 
-You can find some more information on the [OSM GSoC](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2023/Project_ideas) page.
+You can find some more information on the [OSM GSoC](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026/Project_ideas) page.
 
-Very soon we'll give some more context around the project and outline the rough steps.
-
-You can contact us to express your interest in the associated issue: https://github.com/valhalla/valhalla/issues/3999, and we'll take further communication from there.
+For questions or general inquiries, please use valhalla.gsoc at gmail.com.
 
 ## The process
 
-Officially the application period for GSoC will start on 20.03.2023. However, we understand and appreciate that you don't want to wait that long to get your hands dirty. We'd ask you to follow the following:
+An ideal candidate does:
 
 1. Learn about OpenStreetMap as a whole. Create an account and do some mapping in your local area. Specifically focus on roads and their attributes. After all, this is a routing project.
-2. Get to know the Valhalla project by building it locally (no Docker!), set up your development environment in either CLion or VS Code and use the available documentation to build a graph for your favorite city or region.
+2. Get to know the Valhalla project by building it locally (no Docker!), set up a proper C++ development environment in your preferred IDE and use the available documentation to build a graph for your favorite city or region.
 3. Tackle **one** open issue or, even better, create an issue yourself with stuff you think would be great to have, such as improving documentation. Clearly state that you want to fix the open issue and we'll assign you. If we don't hear anything from you in 3 days, you'll be unassigned and it's given to the next candidate. Also, see [Rule 1](#rule-1-leave-us-alone) and [Rule 2](#rule-2-dont-be-fancy).
 4. Let us know when you think your PR is ready for review. This is a critical point for us, as it shows how you did what without our intervention. 
-5. If you're still there, congrats! Though that's not the final pass to being selected. You'll still have to write the full project proposal. We recommend handing in the proposal as early as possible so there's enough time smoothen out the rough edges. Plan realistically: there's only around 10 weeks and it's at minimum a 50% job.
+5. If you're still there, congrats! Though that's not the final pass to being selected. You'll still have to write the full project proposal. We recommend handing in the proposal as early as possible so there's enough time smoothen out the rough edges with our support. Plan realistically: there's only around 10 weeks and it's at minimum a 50% job.
 
 ## The rules
 
@@ -36,9 +34,15 @@ During the pre-selection period, i.e. until the end of point 3 in [the process](
 
 If open source was a phone, we prefer the [Nokia 6210](https://en.wikipedia.org/wiki/Nokia_6210) (yes, we're that old!) over the newest iPhone. The former will still run on the first battery charge after the latter's screen had to be replaced 4 times. Low maintenance is the goal. Internalize that. Be simple, do what everyone actually needs: fix bugs, improve coverage, increase efficiency. Make us happy.
 
-That’s it!
+#### Rule 3: Mark AI contributions!
 
-Applications run 20.03. – 04.04.2023, but the real time to start working is now. Selections will be announced on May 4th.
+PRs that include AI generated content, may that be in code, in the PR description or in documentation need to **clearly mark the AI-generated sections** as such, for example, by mentioning all use of AI in the PR description.
+
+#### Rule 4: Include actual proof!
+
+Include proof that you ran the generated code on an actual installation of Valhalla. Adding and executing tests will not be sufficient. You need to show that the code actually solves the problem the PR claims to solve.
+
+If any of these rules are violated we may either ask to adhere to them or close the PR without right away.
 
 Good luck!
 

@@ -38,6 +38,8 @@ If open source was a phone, we prefer the [Nokia 6210](https://en.wikipedia.org/
 
 PRs that include AI generated content, may that be in code, in the PR description or in documentation need to **clearly mark the AI-generated sections** as such, for example, by mentioning all use of AI in the PR description.
 
+Note, that we will **strongly prefer** non-AI generated PRs/applications!
+
 #### Rule 4: Include actual proof!
 
 Include proof that you ran the generated code on an actual installation of Valhalla. Adding and executing tests will not be sufficient. You need to show that the code actually solves the problem the PR claims to solve.

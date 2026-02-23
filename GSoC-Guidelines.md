@@ -2,7 +2,7 @@ In the following sections, we'd like to describe a bit better what we expect fro
 
 ## The project
 
-You can find some more information on the [OSM GSoC](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026/Project_ideas) page.
+You can find some more information on the [OSM GSoC](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026/Project_ideas) page. Please refrain from PRs which clearly solve (parts of) the project idea before being selected as the successful GSoC candidate.
 
 For questions or general inquiries, please use valhalla.gsoc at gmail.com.
 

@@ -1,5 +1,7 @@
 In the following sections, we'd like to describe a bit better what we expect from applicants and what applicants can expect from us (and what not). Anyone wanting to engage with our project for GSoC 2026 should read and follow this document carefully.
 
+Before you continue, take a moment and read [this comment](https://github.com/valhalla/valhalla/pull/5979#issuecomment-4100622321) for one of the maintainer's perspective on GSoC.
+
 ## The project
 
 You can find some more information on the [OSM GSoC](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026/Project_ideas) page. Please refrain from PRs which clearly solve (parts of) the project idea before being selected as the successful GSoC candidate.

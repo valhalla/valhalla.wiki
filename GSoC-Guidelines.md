@@ -34,9 +34,11 @@ During the pre-selection period, i.e. until the end of point 3 in [the process](
 
 If open source was a phone, we prefer the [Nokia 6210](https://en.wikipedia.org/wiki/Nokia_6210) (yes, we're that old!) over the newest iPhone. The former will still run on the first battery charge after the latter's screen had to be replaced 4 times. Low maintenance is the goal. Internalize that. Be simple, do what everyone actually needs: fix bugs, improve coverage, increase efficiency. Make us happy.
 
-#### Rule 3: Mark AI contributions!
+#### Rule 3: Mark AI contributions (or the lack of it)!
 
-PRs that include AI generated content, may that be in code, in the PR description or in documentation need to **clearly mark the AI-generated sections** as such, for example, by mentioning all use of AI in the PR description.
+**Any PR** needs to include a note about AI, even if there was absolutely no generative AI involved. And we mean _generative_. If you use explorative AI to better understand the code base, that's exactly the right thing to do, and not at all noteworthy.
+
+PRs that do include AI generated content, may that be in code, in the PR description or in documentation need to **clearly mark the AI-generated sections** as such, for example, by mentioning all use of AI in the PR description.
 
 Note, that we will **strongly prefer** non-AI generated PRs/applications!
 
@@ -44,7 +46,13 @@ Note, that we will **strongly prefer** non-AI generated PRs/applications!
 
 Include proof that you ran the generated code on an actual installation of Valhalla. Adding and executing tests will not be sufficient. You need to show that the code actually solves the problem the PR claims to solve.
 
-If any of these rules are violated we may either ask to adhere to them or close the PR without right away.
+#### Rule 5: Mark PR as GSoC contribution
+
+This should be really obvious but is in > 90% of the PRs not being done: just include a simple line in your PR description to let us know your contribution is with regards to GSoC.
+
+---
+
+If any of these rules are violated we may either ask to adhere to them or close the PR without right away. That will also happen if we have strong indicators that we're being lied to (e.g. when explicitly noting _no_ generative AI usage).
 
 Good luck!
 
